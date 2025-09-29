@@ -2,7 +2,7 @@
 
 module Np
   class Debugger
-    ALLOWED_FUNCTIONS = %i[respond_to? is_a? kind_of? instance_of? nil? eql?].to_set.freeze
+    ALLOWED_FUNCTIONS = %i[respond_to? is_a? kind_of? instance_of? nil? eql? end_with?].to_set.freeze
 
     attr_accessor :pattern, :ruby
 
